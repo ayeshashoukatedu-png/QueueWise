@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Personal database
+queuewise.db
+queuewise.db-journal
+queuewise.db-wal
+queuewise.db-shm
+
+# Generated exports
+exports/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
